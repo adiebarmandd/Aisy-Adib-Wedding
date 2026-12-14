@@ -30,9 +30,9 @@ export const weddingConfig: WeddingConfig = {
   // --- TANGGAL DAN WAKTU ACARA ---
   // Format ISO 8601 dengan zona waktu WIB (+07:00)
   // CATATAN: Tanggal 01 Juli 2026. Countdown otomatis mendeteksi jika tanggal telah berlalu
-  weddingDate: '2027-03-03T09:00:00+07:00',
+  weddingDate: '2027-03-17T09:00:00+07:00',
   eventDay: 'Rabu',
-  eventDateLabel: '03 Maret 2027',
+  eventDateLabel: '17 Maret 2027',
   akadTime: '09.00 WIB – Selesai',
   receptionTime: '10.00 WIB – Selesai',
 
