@@ -88,9 +88,7 @@ export const OpeningCover: React.FC<OpeningCoverProps> = ({
               <p className="font-sans text-[11px] text-[#73765D] uppercase tracking-wider mb-0.5">
                 Kepada Yth.
               </p>
-              <p className="font-sans text-[11px] text-[#63564A] mb-1 font-normal">
-                Bapak/Ibu/Saudara/i
-              </p>
+
               <h2 className="font-serif text-lg sm:text-xl font-semibold text-[#41372F] px-2 py-0.5 border-b border-[#B69A70]/25 inline-block max-w-full break-words">
                 {guestName}
               </h2>
