@@ -3,29 +3,29 @@ import { WeddingConfig } from '../types/wedding'
 /**
  * ============================================================================
  * KONFIGURASI UTAMA UNDANGAN PERNIKAHAN DIGITAL
- * The Wedding of Furina & Aether
+ * The Wedding of Aisy & Adib
  * ============================================================================
  * Semua data nama, tanggal, lokasi, rekening, media, dan fitur interaktif
  * diatur melalui satu file konfigurasi ini.
  */
 export const weddingConfig: WeddingConfig = {
   // --- IDENTITAS MEMPELAI ---
-  brideName: 'Furina',
-  groomName: 'Aether',
+  brideName: 'Aisy',
+  groomName: 'Adib',
   
   // Ganti dengan nama lengkap dan gelar mempelai wanita
-  brideFullName: 'Furina Water Archon', // Ganti: [Nama Lengkap Mempelai Wanita]
+  brideFullName: 'Aisyatul Mujahidah', // Ganti: [Nama Lengkap Mempelai Wanita]
   
   // Ganti dengan nama lengkap dan gelar mempelai pria
-  groomFullName: 'Aether The Traveler', // Ganti: [Nama Lengkap Mempelai Pria]
+  groomFullName: 'Adib Latif Azhar', // Ganti: [Nama Lengkap Mempelai Pria]
 
   // Orang tua mempelai wanita
-  brideFather: 'Neuvilette', // Ganti: Contoh: Bapak H. Ahmad
-  brideMother: 'Ronnova',   // Ganti: Contoh: Ibu Hj. Fatimah
+  brideFather: 'Sadheli', // Ganti: Contoh: Bapak H. Ahmad
+  brideMother: 'Kudiyah',   // Ganti: Contoh: Ibu Hj. Fatimah
 
   // Orang tua mempelai pria
-  groomFather: 'Diluc',   // Ganti: Contoh: Bapak H. Abdullah
-  groomMother: 'Lumine',     // Ganti: Contoh: Ibu Hj. Aisyah
+  groomFather: 'Matsani',   // Ganti: Contoh: Bapak H. Abdullah
+  groomMother: 'Istirokhah',     // Ganti: Contoh: Ibu Hj. Aisyah
 
   // --- TANGGAL DAN WAKTU ACARA ---
   // Format ISO 8601 dengan zona waktu WIB (+07:00)
@@ -38,7 +38,7 @@ export const weddingConfig: WeddingConfig = {
 
   // --- LOKASI DAN PETA ---
   venueName: 'Kediaman Mempelai Wanita',
-  venueAddress: 'Desa Fountaine, RT. 03/RW. 02, Kedung, Jepara, Jawa Tengah',
+  venueAddress: 'Desa Sowan Kidul, RT. 02/RW. 02, Kedung, Jepara, Jawa Tengah',
 
   /**
    * URL Google Maps
@@ -46,7 +46,7 @@ export const weddingConfig: WeddingConfig = {
    * Contoh: 'https://maps.app.goo.gl/...'
    * Jika dibiarkan string kosong, tombol Google Maps akan dinonaktifkan dengan status ramah.
    */
-  googleMapsUrl: 'https://maps.app.goo.gl/DJK2WccxkrXNxqR36', // Ganti: Masukkan URL Google Maps di sini
+  googleMapsUrl: 'https://maps.app.goo.gl/RLaqrteCVcVB3ugV6?g_st=aw', // Ganti: Masukkan URL Google Maps di sini
 
   // --- FOTO MEMPELAI ---
   /**
@@ -54,8 +54,8 @@ export const weddingConfig: WeddingConfig = {
    * Contoh: '/images/istri.jpg' atau '/images/suami.jpg'
    * Jika dibiarkan string kosong (''), website menampilkan placeholder artistik bernuansa floral.
    */
-  bridePhoto: '/images/furina.jpg', // Ganti: Masukkan path foto Istri di sini, misal: '/images/bride.jpg'
-  groomPhoto: '/images/aether.jpg', // Ganti: Masukkan path foto Suami di sini, misal: '/images/groom.jpg'
+  bridePhoto: '/images/Aisy.jpg', // Ganti: Masukkan path foto Istri di sini, misal: '/images/bride.jpg'
+  groomPhoto: '/images/Adib.jpg', // Ganti: Masukkan path foto Suami di sini, misal: '/images/groom.jpg'
 
   // --- HERO VIDEO ---
   /**
@@ -89,12 +89,12 @@ export const weddingConfig: WeddingConfig = {
     {
       bankName: 'BANK BRI (BRI)',
       accountNumber: '588901014689532', // Ganti: Nomor rekening mempelai wanita
-      accountHolder: 'Furina',       // Ganti: Atas nama pemilik rekening
+      accountHolder: 'Aisy',       // Ganti: Atas nama pemilik rekening
     },
     {
       bankName: 'Bank Syariah Indonesia (BSI)',
       accountNumber: '588901014689532', // Ganti: Nomor rekening mempelai pria
-      accountHolder: 'Aether', // Ganti: Atas nama pemilik rekening
+      accountHolder: 'Adib', // Ganti: Atas nama pemilik rekening
     },
   ],
 
