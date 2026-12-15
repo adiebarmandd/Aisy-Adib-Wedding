@@ -20,8 +20,8 @@ export const weddingConfig: WeddingConfig = {
   groomFullName: 'Adib Latif Azhar', // Ganti: [Nama Lengkap Mempelai Pria]
 
   // Orang tua mempelai wanita
-  brideFather: 'Sadheli', // Ganti: Contoh: Bapak H. Ahmad
-  brideMother: 'Kudiyah',   // Ganti: Contoh: Ibu Hj. Fatimah
+  brideFather: 'Sandeli', // Ganti: Contoh: Bapak H. Ahmad
+  brideMother: 'Kutiyatun',   // Ganti: Contoh: Ibu Hj. Fatimah
 
   // Orang tua mempelai pria
   groomFather: 'Matsani',   // Ganti: Contoh: Bapak H. Abdullah
@@ -38,7 +38,7 @@ export const weddingConfig: WeddingConfig = {
 
   // --- LOKASI DAN PETA ---
   venueName: 'Kediaman Mempelai Wanita',
-  venueAddress: 'Desa Sowan Kidul, RT. 02/RW. 02, Kedung, Jepara, Jawa Tengah',
+  venueAddress: 'Desa Sowan Kidul, Gang Cempaka RT. 01/RW. 02, Kedung, Jepara, Jawa Tengah',
 
   /**
    * URL Google Maps
