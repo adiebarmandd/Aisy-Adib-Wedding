@@ -75,3 +75,17 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Bunga di belakang foto: goyang pelan */
+@keyframes flower-sway {
+  0%, 100% { rotate: -2.5deg; }
+  50%      { rotate: 2.5deg; }
+}
+.flower-sway {
+  transform-origin: 50% 85%;
+  animation: flower-sway 4.5s ease-in-out infinite;
+  will-change: rotate;
+}
+.flower-sway-alt {
+  animation-delay: -2.2s;
+}
